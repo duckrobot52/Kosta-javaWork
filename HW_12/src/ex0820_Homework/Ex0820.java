@@ -74,7 +74,7 @@ public class Ex0820 {
 
 		File file = new File(name + ".txt");
 
-		if (!file.exists()) {
+		if (file.exists()) {
 			System.out.println(name + "에 해당하는 정보는 없습니다.\n");
 			return;
 		}
